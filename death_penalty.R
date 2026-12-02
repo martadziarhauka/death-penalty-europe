@@ -163,7 +163,6 @@ ggsave("plots/map.png", plot = p,
 map_dp %>%
   arrange(-years_without_dp )
 
-
 #tmp <- dp %>% filter(Country %in% c("GERMANY","MOLDOVA", "BOSNIA" )) %>% select(Country, Year, Deathpenalty, Break_time)
 #dp_summary$Country[grepl("BOSN|KINGDOM|SLOVAK|KOSOV|VATICAN|HOLY", dp_summary$Country)]
 #setdiff(unique(map_europe$region), dp_summary$Country)
