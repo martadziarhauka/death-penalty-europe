@@ -1,5 +1,3 @@
-# death-penalty-europe
-TWD praca_domowa
 # How many years has each European country lived without the death penalty?
 
 ![Map: years without the death penalty in Europe](plots/map.png)
